@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Birthday Form</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Poppins", system-ui, sans-serif;
+      background: #f6f7fb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* Main Card */
+    .capsule {
+      position: relative;
+      width: 100%;
+      max-width: 400px;
+      background: #ffffff;
+      border-radius: 26px;
+      padding: 60px 16px 18px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    }
+
+    /* Floating Icon */
+    .badge {
+      position: absolute;
+      top: -36px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #ff8a00, #ff3d6a);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      color: #fff;
+      box-shadow: 0 10px 22px rgba(255, 61, 106, 0.45);
+    }
+
+    .title {
+      text-align: center;
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: #222;
+    }
+
+    .desc {
+      text-align: center;
+      font-size: 12px;
+      color: #666;
+      margin-bottom: 12px;
+    }
+
+    .iframe-wrap {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #eee;
+    }
+
+    iframe {
+      width: 100%;
+      height: 260px; /* 🔥 compact height */
+      border: none;
+    }
+
+    .note {
+      text-align: center;
+      font-size: 11px;
+      color: #999;
+      margin-top: 10px;
+    }
+
+    /* Mobile Safety */
+    @media (max-width: 420px) {
+      .capsule {
+        padding: 56px 14px 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="capsule">
+    <div class="badge">🎂</div>
+
+    <div class="title">Birthday Surprise</div>
+    <div class="desc">
+      Just a few details & your birthday treat is ready 🎁
+    </div>
+
+    <div class="iframe-wrap">
+      <iframe
+        src="https://goto.dukami.com/widget/form/6scWoN72DiVtkbyznZ0u"
+        data-layout="{'id':'INLINE'}"
+        data-trigger-type="alwaysShow"
+        data-activation-type="alwaysActivated"
+        data-deactivation-type="neverDeactivate"
+        data-form-name="Birthday form"
+        data-height="260"
+        data-form-id="6scWoN72DiVtkbyznZ0u"
+        title="Birthday form">
+      </iframe>
+    </div>
+  </div>
+
+  <script src="https://goto.dukami.com/js/form_embed.js"></script>
+
+</body>
+</html>
